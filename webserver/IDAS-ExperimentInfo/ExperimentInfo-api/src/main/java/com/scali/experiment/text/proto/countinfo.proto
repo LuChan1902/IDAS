@@ -1,0 +1,16 @@
+syntax = "proto3";
+option java_package = "com.scali.experiment.text.proto";
+option java_outer_classname = "MessageCountbyshot";
+message SelectConditionRequest {
+  int32 funId = 1;
+  int32 subId = 2;
+  string signame = 3;
+  int32 treeId = 4;
+  int32 subtreeId = 5;
+
+}
+
+message CountbyShot {
+  int32 shotNum = 1;
+  double shotSize = 2;
+}

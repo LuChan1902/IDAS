@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/IDAS-campaigninfo/Campaigninfo-api/Campaigninfo-api.iml" filepath="$PROJECT_DIR$/IDAS-campaigninfo/Campaigninfo-api/Campaigninfo-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/IDAS-campaigninfo/Campaigninfo-boot/Campaigninfo-boot.iml" filepath="$PROJECT_DIR$/IDAS-campaigninfo/Campaigninfo-boot/Campaigninfo-boot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Storage-Flink.iml" filepath="$PROJECT_DIR$/Storage-Flink.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Storage-Kafka.iml" filepath="$PROJECT_DIR$/Storage-Kafka.iml" />
+      <module fileurl="file://$PROJECT_DIR$/IDAS-logbook/logbook-api/logbook-api.iml" filepath="$PROJECT_DIR$/IDAS-logbook/logbook-api/logbook-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/IDAS-logbook/logbook-boot/logbook-boot.iml" filepath="$PROJECT_DIR$/IDAS-logbook/logbook-boot/logbook-boot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/signalinfo-api.iml" filepath="$PROJECT_DIR$/signalinfo-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/signalinfo-boot.iml" filepath="$PROJECT_DIR$/signalinfo-boot.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pom.xml" />
+        <option value="$PROJECT_DIR$/adesktop/pom.xml" />
+        <option value="$PROJECT_DIR$/sso-common/pom.xml" />
+        <option value="$PROJECT_DIR$/sso-common/sso-user/pom.xml" />
+        <option value="$PROJECT_DIR$/sso-common/sso-base/pom.xml" />
+      </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/IDAS-ExperimentInfo/ExperimentInfo-Kafka/Storage-RealTime/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-ExperimentInfo/ExperimentInfo-Kafka/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-ExperimentInfo/ExperimentInfo-extract/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-campaigninfo/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-common/common-Redis/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-common/common-mybatis-plus/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-desktop/SSO-demo1/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-desktop/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-logbook/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-signalinfo/pom.xml" />
+        <option value="$PROJECT_DIR$/IDAS-springbootadmin/pom.xml" />
+        <option value="$PROJECT_DIR$/provider-log/pom.xml" />
+        <option value="$PROJECT_DIR$/provider-uda/pom.xml" />
+        <option value="$PROJECT_DIR$/sso-common/pom.xml" />
+        <option value="$PROJECT_DIR$/sso-gateway/pom.xml" />
+      </set>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" default="true" project-jdk-name="1.8" project-jdk-type="JavaSDK" />
+</project>

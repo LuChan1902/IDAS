@@ -1,0 +1,46 @@
+server:
+  port: 9095
+
+spring:
+  main:
+    allow-circular-references: true
+  profiles:
+    active: dev
+  application:
+    name: IDAS-gateway
+  cloud:
+    nacos:
+      username: nacos
+      password: cN9w4t%o3Ktb*#_&
+      discovery:
+        server-addr: http://202.127.204.45:8848
+      config:
+        server-addr: http://202.127.204.45:8848
+        file-extension: yml
+        shared-configs[0]:
+          data-id: IDAS-common-dev.yml
+          refresh: true
+#  boot:
+#    admin:
+#      client:
+#        url: http://localhost:9093
+#        username: admin
+#        password: admin
+#management:
+#  endpoint:
+#    health:
+#      show-details: always
+#    shutdown:
+#      enabled: true
+#  endpoints:
+#    web:
+#      exposure:
+#        include: "*"
+#  info:
+#    env:
+#      enabled: true
+logging:
+  level:
+    spring: INFO
+  file:
+    name: /home/IDAS/logs/gateway.log

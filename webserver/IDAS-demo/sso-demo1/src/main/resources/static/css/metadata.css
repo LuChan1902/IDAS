@@ -1,0 +1,28 @@
+.first_text{
+    font-size: 25px;
+    color: hsla(224, 88%, 44%, 0.753);      
+    margin: auto;  
+    vertical-align: middle;
+}
+.second_text{
+    font-size: 20px !important;
+    color: hsla(226, 87%, 3%, 0.753);      
+    margin: auto;  
+    vertical-align: middle;
+}
+.title,
+.webix_ss_header{
+    color: #000;
+    font-size:25px !important;
+    margin:0 auto;
+}
+.pointer {
+    cursor: pointer;
+  }
+.color1{
+    color: rgb(9, 121, 136);
+}
+.color2{
+    font-weight:bold;
+    color: hsla(224, 88%, 44%, 0.753);  
+}

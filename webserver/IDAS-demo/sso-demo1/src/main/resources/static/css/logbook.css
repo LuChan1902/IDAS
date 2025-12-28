@@ -1,0 +1,68 @@
+.movies .webix_dataview_item, .movies .webix_dataview_item.webix_selected{
+    padding: 4px 1px;
+    border-color: #fdfaf8;
+    background-image:none;
+    background-color: rgba(237, 245, 243, 0.85);
+}
+.movies .webix_dataview_item.webix_selected .overall{
+    background-color: #f4f8ef;
+    background: -moz-linear-gradient(top , #DBFFB0 0%, #D0F4A4 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0,#DBFFB0), color-stop(1, #D0F4A4));
+    background: -o-linear-gradient(top, #DBFFB0 0% , #D0F4A4 100%);
+    background: -ms-linear-gradient(top, #DBFFB0 0% , #D0F4A4 100%);
+    background: -moz-linear-gradient(top, #DBFFB0 0% , #D0F4A4 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0,#DBFFB0), color-stop(1, #D0F4A4));
+}
+.overall{
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 8px;
+    height: 65px;
+    padding: 10px;
+    color: #030000;
+    text-shadow: 5 1px 0 #FFFFFF;
+    background-color: #f3f5f8;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0,#edeff4), color-stop(1, #e1e4ea));
+    background: -o-linear-gradient(top, #edeff4 0% , #e1e4ea 100%);
+    background: -ms-linear-gradient(top, #edeff4 0% , #e1e4ea 100%);
+    background: -moz-linear-gradient(top, #edeff4 0% , #e1e4ea 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0,#edeff4), color-stop(1, #e1e4ea));
+    box-shadow: 0px 1px 1px #ebf0fa;
+}
+.rank{
+    font-size: 20px;
+    color:hsla(224, 88%, 44%, 0.753);
+    float: left;
+    line-height:20px;
+    height:40px;
+    vertical-align: middle;
+}
+.title{
+    height:40px;
+    line-height:20px;
+    overflow:hidden;
+    font-weight:bold;
+    float: left;
+    padding-left: 5px;
+    padding-top: 10px;
+    width: 200px;
+    font-size: 20px;
+}
+.title_long{
+    height:40px;
+    line-height:20px;
+    overflow:hidden;
+    /* font-weight:bold; */
+    float: left;
+    padding-left: 5px;
+    width: 400px;
+    font-size: 18px;
+}
+.year{
+    width: 210px;
+    text-align:right;
+}
+.header_top{
+    font-size: 24px;
+}
+/* 控制高度 */

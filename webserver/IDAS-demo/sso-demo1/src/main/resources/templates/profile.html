@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>DEMO1平台</title>
+    <meta name="description" content="App1平台">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   </head>
+<body class="bg-white">
+<div class="d-flex align-content-center flex-wrap">
+    <div class="container">
+        <div class="login-content">
+            <div class="login-logo">
+                <h1>DEMO1平台</h1>
+            </div>
+            <div class="login-form">
+                <form th:action="@{/login}" method="post" th:method="post" class="mt-1">
+                    <div class="form-group">
+                        当前登录用户：<span th:text="${#authentication.name}">admin</span>, <a th:href="@{/logout}">退出</a>
+                    </div>
+                    <div class="form-group" th:text="${name}">
+                        <label>系统名称：</label>App1
+                    </div>
+                    <div class="form-group">
+                        <a href="http://localhost:7007/demo1/system/profile" th:href="${app2ProfileUri}"  target="_blank">App2平台</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

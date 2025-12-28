@@ -1,0 +1,5 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.scali.common.security.config.ResourceServerConfig,\
+  com.scali.common.security.exception.MyAccessDeniedHandler,\
+  com.scali.common.security.exception.MyAuthenticationEntryPoint,\
+  com.scali.common.security.service.PermissionService

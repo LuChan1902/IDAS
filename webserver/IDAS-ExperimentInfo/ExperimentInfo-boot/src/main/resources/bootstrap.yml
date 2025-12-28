@@ -1,0 +1,66 @@
+server:
+  port: 8077
+
+spring:
+  main:
+    allow-circular-references: true
+  profiles:
+    active: dev
+  application:
+    name: IDAS-experimentInfo
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  cloud:
+    nacos:
+      username: nacos
+      password: cN9w4t%o3Ktb*#_&
+      discovery:
+        server-addr: http://202.127.204.45:8848
+      config:
+        server-addr: http://202.127.204.45:8848
+        file-extension: yml
+        shared-configs[0]:
+          data-id: IDAS-common-dev.yml
+          refresh: true
+  kafka:
+    consumer:
+      bootstrap-servers: 202.127.204.45:9002
+      group-id: CampignInfo
+      auto-offset-reset: earliest
+      enable-auto-commit: true
+      auto-commit-interval: 5000ms
+      fetch-max-wait: 500ms
+      fetch-min-size: 1
+      heartbeat-interval: 3000ms
+      max-poll-records: 50
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      properties:
+        spring.json.trusted.packages: '*'
+        max:
+          poll:
+            interval:
+              ms: 600000
+    #        spring.deserializer.key.delegate.class: org.apache.kafka.common.serialization.StringDeserializer
+    #        spring.deserializer.value.delegate.class: org.springframework.kafka.support.serializer.JsonDeserializer
+
+    producer:
+      bootstrap-servers: 202.127.204.45:9002
+      batch-size: 16
+      retries: 0
+      buffer-memory: 33554432
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+logging:
+  level:
+    spring: INFO
+  file:
+    name: /home/IDAS/logs/experimentInfo.log
+#
+mybatis-plus:
+  configuration:
+    # 驼峰下划线转换
+    map-underscore-to-camel-case: true
+#    # 这个配置会将执行的sql打印出来，在开发或测试的时候可以用
+#    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl

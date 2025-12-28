@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.scali.common.redis.config.RedisConfig,\
+  com.scali.common.redis.util.RedisUtils

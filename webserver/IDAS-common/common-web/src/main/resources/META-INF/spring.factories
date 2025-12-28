@@ -1,0 +1,4 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.scali.common.web.config.FeignConfig,\
+  com.scali.common.web.exception.GlobalExceptionHandler,\
+  com.scali.common.web.config.WebMvcConfig

@@ -1,0 +1,36 @@
+server:
+  port: 9091
+
+spring:
+  application:
+    name: IDAS-admin
+  profiles:
+    active: dev
+  main:
+    allow-circular-references: true
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  cloud:
+    nacos:
+      username: nacos
+      password: cN9w4t%o3Ktb*#_&
+      discovery:
+        server-addr: http://202.127.204.45:8848
+      config:
+        server-addr: http://202.127.204.45:8848
+        file-extension: yml
+        shared-configs[0]:
+          data-id: IDAS-common-dev.yml
+          refresh: true
+logging:
+  level:
+    spring: INFO
+  file:
+    name: /home/IDAS/logs/admin.log
+# AD Config
+ldap:
+  url: ldap://202.127.205.5:389
+  base: dc=ipp,dc=ac,dc=cn
+  userDn: cn=LDAP User,ou=people,dc=ipp,dc=ac,dc=cn
+  userPwd: AsippD07

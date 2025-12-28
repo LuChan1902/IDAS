@@ -1,0 +1,10 @@
+{
+    "filesizedb":{
+        "host": "202.127.205.9",
+        "user": "jiaxin.he",
+        "password": "C*bt7^rcQ8fB",
+        "port": 3306,
+        "database": "eastdatadb",
+        "charset": "utf8"
+    }
+}

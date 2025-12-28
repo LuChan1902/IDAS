@@ -1,0 +1,45 @@
+server:
+  port: 9099
+spring:
+  main:
+    allow-circular-references: true
+  thymeleaf:
+    cache: true
+    check-template: true
+    check-template-location: true
+    enabled: true
+    encoding: UTF-8
+    mode: HTML5
+    prefix: classpath:/templates/
+    suffix: .html
+  profiles:
+    active: dev
+  application:
+    name: IDAS-auth
+  cloud:
+    nacos:
+      username: nacos
+      password: cN9w4t%o3Ktb*#_&
+      discovery:
+        server-addr: http://202.127.204.45:8848
+      config:
+        server-addr: http://202.127.204.45:8848
+        file-extension: yml
+        shared-configs[0]:
+          data-id: IDAS-common-dev.yml
+          refresh: true
+  ldap:
+    urls: ldap://202.127.205.5:389
+    base: dc=ipp,dc=ac,dc=cn
+    username: cn=LDAP User,ou=people,dc=ipp,dc=ac,dc=cn
+    password: AsippD07
+#  config:
+#    import:
+#      - nacos:IDAS-auth-dev.yml
+#      - nacos:${spring.application.name}-@profiles.active@.yml
+logging:
+  level:
+    spring: INFO
+  file:
+    name: /home/IDAS/logs/auth.log
+

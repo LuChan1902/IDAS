@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="provider-engineer" />
+        <module name="consumer-9001" />
+      </profile>
+      <profile name="Annotation profile for webserver" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../apache-maven-3.6.3/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../apache-maven-3.6.3/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../apache-maven-3.6.3/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="user-boot" />
+        <module name="signalinfo-boot" />
+        <module name="Storage-Flink" />
+        <module name="Campaigninfo-boot" />
+        <module name="Campaigninfo-api" />
+        <module name="Storage-Kafka" />
+        <module name="signalinfo-api" />
+        <module name="logbook-api" />
+        <module name="logbook-boot" />
+      </profile>
+      <profile name="Annotation profile for User-boot" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="User-boot" />
+      </profile>
+      <profile name="Annotation profile for user-api" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="user-api" />
+      </profile>
+      <profile name="Annotation profile for sso-demo2" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="sso-demo2" />
+      </profile>
+      <profile name="Annotation profile for sso-demo1" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="sso-demo1" />
+      </profile>
+      <profile name="Annotation profile for sso-demo" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="sso-demo" />
+      </profile>
+      <profile name="Annotation profile for common-redis" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="common-redis" />
+      </profile>
+      <profile name="Annotation profile for common-mybatisplus" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="common-mybatisplus" />
+      </profile>
+      <profile name="Annotation profile for common-base" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="common-base" />
+      </profile>
+      <profile name="Annotation profile for IDAS-gateway" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="IDAS-gateway" />
+      </profile>
+      <profile name="Annotation profile for ExperimentInfo-api" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="ExperimentInfo-api" />
+      </profile>
+      <profile name="Annotation profile for ExperimentInfo-boot" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="ExperimentInfo-boot" />
+      </profile>
+      <profile name="Annotation profile for IDAS-auth" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="IDAS-auth" />
+      </profile>
+      <profile name="Annotation profile for common-security" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="common-security" />
+      </profile>
+      <profile name="Annotation profile for common-web" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/projectlombok/lombok/1.16.18/lombok-1.16.18.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct-processor/1.5.0.RC1/mapstruct-processor-1.5.0.RC1.jar" />
+          <entry name="$PROJECT_DIR$/../../../../study-software/apache-maven-3.6.1/conf/org/mapstruct/mapstruct/1.5.0.RC1/mapstruct-1.5.0.RC1.jar" />
+        </processorPath>
+        <module name="common-web" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="common-mybatis-plus" target="1.8" />
+      <module name="ExperimentInfo-extract" target="1.8" />
+      <module name="ExperimentInfo-Kafka" target="1.8" />
+      <module name="IDAS-campaigninfo" target="1.8" />
+      <module name="IDAS-desktop" target="1.8" />
+      <module name="IDAS-logbook" target="1.8" />
+      <module name="IDAS-signalinfo" target="1.8" />
+      <module name="IDAS-springbootadmin" target="1.8" />
+      <module name="provider-log" target="1.8" />
+      <module name="provider-uda" target="1.8" />
+      <module name="sso-base" target="1.8" />
+      <module name="sso-center" target="1.8" />
+      <module name="sso-common" target="1.8" />
+      <module name="SSO-demo1" target="1.8" />
+      <module name="sso-gateway" target="1.8" />
+      <module name="sso-oauth2-server" target="1.8" />
+      <module name="sso-user" target="1.8" />
+      <module name="Storage-RealTime" target="1.8" />
+      <module name="StorageInfo-extract" target="1.8" />
+      <module name="ym-paas-sso-oauth2-server" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Campaigninfo-api" options="-parameters" />
+      <module name="Campaigninfo-boot" options="-parameters" />
+      <module name="ExperimentInfo-Kafka" options="-parameters" />
+      <module name="ExperimentInfo-api" options="-parameters" />
+      <module name="ExperimentInfo-boot" options="-parameters" />
+      <module name="ExperimentInfo-extract" options="-parameters" />
+      <module name="IDAS-ExperimentInfo" options="" />
+      <module name="IDAS-auth" options="-parameters" />
+      <module name="IDAS-campaigninfo" options="-parameters" />
+      <module name="IDAS-common" options="" />
+      <module name="IDAS-demo" options="" />
+      <module name="IDAS-desktop" options="-parameters" />
+      <module name="IDAS-gateway" options="-parameters" />
+      <module name="IDAS-logbook" options="-parameters" />
+      <module name="IDAS-springbootadmin" options="-parameters" />
+      <module name="SSO-demo1" options="-parameters" />
+      <module name="Storage-Flink" options="-parameters" />
+      <module name="Storage-Kafka" options="-parameters" />
+      <module name="Storage-RealTime" options="-parameters" />
+      <module name="StorageInfo-extract" options="-parameters" />
+      <module name="User-boot" options="-parameters" />
+      <module name="common-base" options="-parameters" />
+      <module name="common-mybatis-plus" options="-parameters" />
+      <module name="common-mybatisplus" options="-parameters" />
+      <module name="common-redis" options="-parameters" />
+      <module name="common-security" options="-parameters" />
+      <module name="common-web" options="-parameters" />
+      <module name="consumer-9001" options="-parameters" />
+      <module name="logbook-api" options="-parameters" />
+      <module name="logbook-boot" options="-parameters" />
+      <module name="provider-engineer" options="-parameters" />
+      <module name="provider-log" options="-parameters" />
+      <module name="provider-uda" options="-parameters" />
+      <module name="signalinfo-api" options="-parameters" />
+      <module name="signalinfo-boot" options="-parameters" />
+      <module name="sso-base" options="-parameters" />
+      <module name="sso-center" options="-parameters" />
+      <module name="sso-common" options="-parameters" />
+      <module name="sso-demo" options="-parameters" />
+      <module name="sso-demo1" options="-parameters" />
+      <module name="sso-demo2" options="-parameters" />
+      <module name="sso-gateway" options="-parameters" />
+      <module name="sso-oauth2-server" options="-parameters" />
+      <module name="sso-user" options="-parameters" />
+      <module name="user-api" options="-parameters" />
+      <module name="user-boot" options="-parameters" />
+      <module name="ym-paas-sso-oauth2-server" options="-parameters" />
+    </option>
+  </component>
+</project>

@@ -1,0 +1,14 @@
+target/
+*.jar
+*.log
+**/target/
+**/*.jar
+**/*.log
+**/target/
+**/*.jar
+**/*.log
+.DS_Store
+**/target/
+**/*.jar
+**/*.log
+.DS_Store

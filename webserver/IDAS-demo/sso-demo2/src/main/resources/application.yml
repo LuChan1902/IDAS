@@ -1,0 +1,13 @@
+server:
+  port: 5000
+
+spring:
+  application:
+    name: demo2
+idas:
+  sso:
+    client-id: demo2
+    client-secret: 123456
+    redirect-uri: http://127.0.0.1:5000/callback.html
+    access-token-uri: http://202.127.205.60:9095/IDAS-auth/oauth/token
+    user-info-uri: http://202.127.205.60:9095/IDAS-admin/api/v1/users/me

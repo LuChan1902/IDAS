@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta content="text/html;charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" th:href="@{/css/webix.css}" type="text/css" media="screen" charset="utf-8">
+    <link rel="stylesheet" th:href="@{/css/filemanager.css}" type="text/css" media="screen" charset="utf-8">
+    <link rel="stylesheet" th:href="@{/css/styles.css}" type="text/css" media="screen" charset="utf-8">
+    <link rel="stylesheet" type="text/css" th:href="@{/css/cdn.css}">
+    <!-- 样式 -->
+    <script th:src="@{/js/webix/webix.js}" type="text/javascript"></script>
+
+    <script th:src="@{/js/app.js}" type="text/javascript" charset="utf-8"></script>
+    <script th:src="@{/js/wins.js}" type="text/javascript" charset="utf-8"></script>
+    <script  th:src="@{/js/data.js}" type="text/javascript" charset="utf-8"></script>
+    <title>IDAS集成数据访问系统</title>
+
+</head>
+
+<body onunload="extraApp.destroyApp()">
+<script type="text/javascript" charset="utf-8">
+    desktopApp.init();
+</script>
+
+</body>
+
+</html>

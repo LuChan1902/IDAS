@@ -1,0 +1,25 @@
+server:
+  port: 7008
+  servlet:
+    context-path: /demo1
+
+spring:
+  application:
+    name: demo1
+    version: 1.0
+
+HOST:
+  SERVER: http://202.127.205.60:9095/IDAS-auth/oauth
+security:
+  oauth2:
+    client:
+      client-id: demo1
+      client-secret: 123456
+      access-token-uri: ${HOST.SERVER}/token
+      user-authorization-uri: ${HOST.SERVER}/authorize
+    resource:
+      jwt:
+        key-uri: ${HOST.SERVER}/token_key
+
+app1:
+  profile-uri: http://localhost:7007/demo1/system/profile

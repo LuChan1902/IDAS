@@ -1,0 +1,76 @@
+{
+    "nacoscenter": {
+        "host": "202.127.205.60",
+        "NAMESPACE": "",
+        "registername": "FilesizeExtract",
+        "registerport": "7777"
+    },
+    "filesizedb":{
+        "host": "202.127.205.9",
+        "user": "jiaxin.he",
+        "password": "C*bt7^rcQ8fB",
+        "port": 3306,
+        "database": "eastdatadb",
+        "charset": "utf8"
+    },
+    "metadatadb": {
+        "host": "202.127.205.11",
+        "username": "metadbadmin",
+        "database": "meta_database",
+        "password": "Solaris%252012%2A",
+        "port": 27017,
+        "charset": "utf8",
+        "url": "mongodb://metadbadmin:Solaris%252012%2A@202.127.205.11:27017/meta_database"
+    },
+    "filelocation": {
+        "path1": "/var/ftp/pub/eastdata/new/east",
+        "path2": "/var/ftp/pub/eastdata/new/east_1",
+        "path3": "/var/ftp/pub/eastdata/arch1/east",
+        "path4": "/var/ftp/pub/eastdata/arch1/east_1",
+        "path5": "/var/ftp/pub/eastdata/arch2/east",
+        "path6": "/var/ftp/pub/eastdata/arch2/east_1",
+        "t1": "/var/ftp/pub/eastdata/new/east/t1",
+        "t2": "/var/ftp/pub/eastdata/new/east/t2",
+        "t3": "/var/ftp/pub/eastdata/new/east/t3",
+        "t4": "/var/ftp/pub/eastdata/new/east/t4",
+        "t5": "/var/ftp/pub/eastdata/new/east/t5",
+        "t6": "/var/ftp/pub/eastdata/new/east/t6",
+        "t7": "/var/ftp/pub/eastdata/new/east/t7",
+        "t8": "/var/ftp/pub/eastdata/new/east/t8",
+        "east": "/var/ftp/pub/eastdata/new/east/east",
+        "e1t1": "/var/ftp/pub/eastdata/new/east_1/e1t1",
+        "e1t2": "/var/ftp/pub/eastdata/new/east_1/e1t2",
+        "e1t3": "/var/ftp/pub/eastdata/new/east_1/e1t3",
+        "e1t4": "/var/ftp/pub/eastdata/new/east_1/e1t4",
+        "e1t5": "/var/ftp/pub/eastdata/new/east_1/e1t5",
+        "e1t6": "/var/ftp/pub/eastdata/new/east_1/e1t6",
+        "e1t7": "/var/ftp/pub/eastdata/new/east_1/e1t7",
+        "e1t8": "/var/ftp/pub/eastdata/new/east_1/e1t8",
+        "east1": "/var/ftp/pub/eastdata/new/east_1/east_1"
+    },
+    "mdsAddress": {
+        "path": "202.127.204.12"
+    },
+    "mdsData": {
+        "host": "202.127.205.9",
+        "user": "jiaxin.he",
+        "password": "C*bt7^rcQ8fB",
+        "port": 3306,
+        "database": "webscope_db",
+        "charset": "utf8"
+    },
+    "redis": {
+        "host": "202.127.204.45",
+        "password": "cascas",
+        "port": 9726
+    },
+    "kafka": {
+        "host": "202.127.204.45:9002",
+        "topic1": "updatelist",
+        "topic2": "pulselist",
+        "topic3": "camplist"
+    },
+    "mdsexperiment": {
+        "host": "202.127.204.12"
+    }
+}
